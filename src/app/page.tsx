@@ -18,9 +18,10 @@ export default function Home() {
         <div className="absolute inset-0 z-0">
           <div className="absolute inset-0 bg-gradient-to-r from-white via-white/80 to-transparent dark:from-slate-950 dark:via-slate-950/80 z-10" />
           <Image
-            src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=2070&auto=format&fit=crop"
+            src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=2072&auto=format&fit=crop"
             alt="Hero Background"
             fill
+            sizes="100vw"
             className="object-cover"
             priority
           />
@@ -122,9 +123,10 @@ export default function Home() {
         <div className="relative rounded-[3rem] overflow-hidden bg-slate-900 dark:bg-indigo-950 p-12 md:p-24 text-center">
           <div className="absolute inset-0 opacity-20">
             <Image
-              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=2072&auto=format&fit=crop"
+              src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=2070&auto=format&fit=crop"
               alt="CTA Background"
               fill
+              sizes="100vw"
               className="object-cover"
             />
           </div>
